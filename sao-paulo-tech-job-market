@@ -1,0 +1,20 @@
+sao-paulo-tech-job-market/
+│
+├── README.md
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   └── salary_analysis.ipynb
+│
+├── src/
+│   └── analysis.py
+│
+├── reports/
+│   └── market_overview.md
+│
+├── visualizations/
+│
+├── requirements.txt
+└── LICENSE
